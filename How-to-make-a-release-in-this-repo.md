@@ -1,3 +1,4 @@
+1. Update 3P notices in the README if dependencies have changed since last release. `node scripts/generateThirdPartyList.js`
 1. Update `version` in package.json
 1. Run `npm install`
 1. Commit changes to `package.json` and `package-lock.json`
